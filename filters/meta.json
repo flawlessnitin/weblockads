@@ -1,52 +1,52 @@
 {
-  "builtAt": 1792511530136,
+  "builtAt": 1796232032232,
   "rulesets": [
     {
       "id": "ublock",
       "enabled": true,
-      "ruleCount": 1182
+      "ruleCount": 1062
     },
     {
       "id": "easylist",
       "enabled": true,
-      "ruleCount": 56372
+      "ruleCount": 51883
     },
     {
       "id": "easyprivacy",
       "enabled": true,
-      "ruleCount": 56300
+      "ruleCount": 56836
     },
     {
       "id": "indianlist",
       "enabled": true,
-      "ruleCount": 5381
+      "ruleCount": 5492
     }
   ],
   "sources": [
     {
       "id": "ublock",
       "url": "https://ublockorigin.github.io/uAssets/filters/filters.txt",
-      "sha256": "50e8f75fee3e863417ff1dea445a542053962fda37591dda1af082d3f11895c9"
+      "sha256": "e60c5e126d792f8e7225cada39b28bf41560368a87843ed3eebbc83623361f63"
     },
     {
       "id": "ublock-quick-fixes",
       "url": "https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt",
-      "sha256": "64a96634d7da98711ab89cfba98cfbafd1d8c2dcecf9f2ffcdabc383c7719575"
+      "sha256": "1834c527cefc732552da286413538d0d66e1dab4cb260514b6e975373b0fea6c"
     },
     {
       "id": "easylist",
       "url": "https://easylist.to/easylist/easylist.txt",
-      "sha256": "a52bce79b8fe79982e6764d2d3594640df1ce646c94d8d87db68d1158472c044"
+      "sha256": "a6805e40abccd7eeb23cdf85535084e9573b2303e71b44554d8c3684a0cacbb1"
     },
     {
       "id": "easyprivacy",
       "url": "https://easylist.to/easylist/easyprivacy.txt",
-      "sha256": "3688cb71e8340fd45e4fab24da8b53aa59aa5086e268b9c9f92a72cab7b7923e"
+      "sha256": "d345ef5f25c8675aa310aa4e1fb26d38a5736accfa70d0dca764cf44878a393a"
     },
     {
       "id": "indianlist",
       "url": "https://easylist-downloads.adblockplus.org/indianlist.txt",
-      "sha256": "84b00c71c93283cbab22561fb0b3bef60e87f715a2518af4456425608e3fd36b"
+      "sha256": "1a54371b15ae12c88b74d091bc74dba0378abf906a2c15da23e7ad7db30561e4"
     }
   ]
 }
